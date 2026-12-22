@@ -47,9 +47,3 @@ pre, table {
 table {
     display: block;
 }
-dt {
-    font-weight: bold;
-}
-dd {
-    margin: 0 0 1em 0;
-}

@@ -1,30 +1,19 @@
 ---
 layout: default
-description: Joe Schlimmer makes photos, paddling maps and flight sim trips.
+description: Joe Schlimmer dot com
 ---
-<p>I'm Joe. I take photos, race canoes, make maps for paddlers and keep computers running. This is where I keep track of it all.</p>
+<p>Hi, I'm Joe. I race canoes, take photos and work in IT.</p>
 
 <p><img src="/images/header2.jpg" alt="Canoeists paddling"></p>
 
-<h2>Things I make</h2>
-<dl>
-  <dt><a href="https://wcrp.cc/">Wandering Camera Ramblings Page</a></dt>
-  <dd>My photos, with new pictures and albums as I add them.</dd>
-  <dt><a href="https://paddlespots.schlimmers.space/">PaddleSpots</a></dt>
-  <dd>Open source maps for paddlers: launch spots, GPS tracks, hazards and race pit stops.</dd>
-  <dt><a href="https://wcrp.neocities.org/">Tour de Aero USA</a></dt>
-  <dd>Flying around the USA with Mike in small crappy planes in Microsoft Flight Simulator.</dd>
-</dl>
-
-<h2>Things I do</h2>
+<h2>Projects</h2>
 <ul>
-  <li>Canoe racing</li>
-  <li>Skiing, cycling, running, hiking and camping</li>
-  <li>Plants</li>
-  <li>Mac, Windows and Linux sysadmin work, scripting and automation</li>
+  <li><a href="https://wcrp.cc/">Photos</a></li>
+  <li><a href="https://paddlespots.schlimmers.space/">PaddleSpots</a></li>
+  <li><a href="https://wcrp.neocities.org/">Tour de Aero USA</a></li>
 </ul>
 
-<h2>Latest posts</h2>
+<h2>Posts</h2>
 <ul>
 {% for post in site.posts limit:5 %}  <li>{{ post.date | date: "%Y-%m-%d" }} <a href="{{ post.url }}">{{ post.title }}</a></li>
 {% endfor %}</ul>
