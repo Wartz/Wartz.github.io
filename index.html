@@ -1,54 +1,31 @@
---- 
-layout: default 
 ---
+layout: default
+description: Joe Schlimmer makes photos, paddling maps and flight sim trips.
+---
+<p>I'm Joe. I take photos, race canoes, make maps for paddlers and keep computers running. This is where I keep track of it all.</p>
 
-<div class="pure-g main">
-    <div class="pure-u-md-1 container">
-        <div class="pure-u-1 content">
-            <div class="pure-u-1 headline">
-                <!-- jekyll generated article list -->
-                <ul class="article">
-                    {% for post in site.posts %}
-                    <li>
-                        <a href="{{ post.url }}">{{ post.title }}</a>
-                    </li>
-                    {% endfor %}
-                </ul>
-            </div>
-        </div>
-    </div>
-</div>
-<div class="pure-g main">    
-    <div class="pure-u-md-1-2 container">
-        <div class="pure-u-1 content">
-            <div class="pure-u-1 ">
-                <h1 class="pure-u-1 section-header">Things I do...</h1>
-                <ul>
-                    <li>Desktop Architect</li>
-                    <li>Windows sysadmin</li>
-                    <li>Linux sysadmin</li>
-                    <li>DevOps</li>
-                    <li>I &#9829; Automation platforms</li>
-                    <li>Scripting and toolmaking</li>
-                    <li>Webdev</li>
-                </ul>
-            </div>
-        </div>
-    </div>
-    <div class="pure-u-md-1-2 container">
-        <div class="pure-u-1 content">
-            <h1 class="pure-u-1 section-header">in real life. </h1>
-            <div class="pure-u-1 ">
-                <ul>
-                    <li>Canoe Racing</li>
-                    <li>Skiing!</li>
-                    <li>Cycling!</li>
-                    <li>Running</li>
-                    <li>Hiking</li>
-                    <li>Camping</li>
-                    <li>Plants</li>
-                </ul>
-            </div>
-        </div>
-    </div>
-</div>
+<p><img src="/images/header2.jpg" alt="Canoeists paddling"></p>
+
+<h2>Things I make</h2>
+<dl>
+  <dt><a href="https://wcrp.cc/">Wandering Camera Ramblings Page</a></dt>
+  <dd>My photos, with new pictures and albums as I add them.</dd>
+  <dt><a href="https://paddlespots.schlimmers.space/">PaddleSpots</a></dt>
+  <dd>Open source maps for paddlers: launch spots, GPS tracks, hazards and race pit stops.</dd>
+  <dt><a href="https://wcrp.neocities.org/">Tour de Aero USA</a></dt>
+  <dd>Flying around the USA with Mike in small crappy planes in Microsoft Flight Simulator.</dd>
+</dl>
+
+<h2>Things I do</h2>
+<ul>
+  <li>Canoe racing</li>
+  <li>Skiing, cycling, running, hiking and camping</li>
+  <li>Plants</li>
+  <li>Mac, Windows and Linux sysadmin work, scripting and automation</li>
+</ul>
+
+<h2>Latest posts</h2>
+<ul>
+{% for post in site.posts limit:5 %}  <li>{{ post.date | date: "%Y-%m-%d" }} <a href="{{ post.url }}">{{ post.title }}</a></li>
+{% endfor %}</ul>
+<p><a href="/posts/">All posts</a></p>
