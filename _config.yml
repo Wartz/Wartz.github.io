@@ -1,4 +1,12 @@
-include: [.htaccess]
+include: [.htaccess, .well-known]
+# GitHub Pages runs Jekyll 3, where this list replaces the defaults,
+# so the default entries are repeated here.
+exclude:
+  - azure-pipelines.yml
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor
 timezone: America/New_York
 encoding: utf-8
 permalink: pretty

@@ -2,7 +2,7 @@
 layout: default
 title: First Post. THis is a Post. More in the title
 ---
-#This is a Post.
+# This is a Post.
 
 I am talking.
 
