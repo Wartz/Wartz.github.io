@@ -1,54 +1,46 @@
---- 
-layout: default 
 ---
+layout: default
+description: Joe Schlimmer dot com
+---
+<p><img src="/images/header2.jpg" alt="Canoeists paddling"></p>
 
-<div class="pure-g main">
-    <div class="pure-u-md-1 container">
-        <div class="pure-u-1 content">
-            <div class="pure-u-1 headline">
-                <!-- jekyll generated article list -->
-                <ul class="article">
-                    {% for post in site.posts %}
-                    <li>
-                        <a href="{{ post.url }}">{{ post.title }}</a>
-                    </li>
-                    {% endfor %}
-                </ul>
-            </div>
-        </div>
-    </div>
-</div>
-<div class="pure-g main">    
-    <div class="pure-u-md-1-2 container">
-        <div class="pure-u-1 content">
-            <div class="pure-u-1 ">
-                <h1 class="pure-u-1 section-header">Things I do...</h1>
-                <ul>
-                    <li>Desktop Architect</li>
-                    <li>Windows sysadmin</li>
-                    <li>Linux sysadmin</li>
-                    <li>DevOps</li>
-                    <li>I &#9829; Automation platforms</li>
-                    <li>Scripting and toolmaking</li>
-                    <li>Webdev</li>
-                </ul>
-            </div>
-        </div>
-    </div>
-    <div class="pure-u-md-1-2 container">
-        <div class="pure-u-1 content">
-            <h1 class="pure-u-1 section-header">in real life. </h1>
-            <div class="pure-u-1 ">
-                <ul>
-                    <li>Canoe Racing</li>
-                    <li>Skiing!</li>
-                    <li>Cycling!</li>
-                    <li>Running</li>
-                    <li>Hiking</li>
-                    <li>Camping</li>
-                    <li>Plants</li>
-                </ul>
-            </div>
-        </div>
-    </div>
+<h2>Projects</h2>
+<ul>
+  <li><a href="/photos/">Photos</a></li>
+  <li><a href="https://paddlespots.schlimmers.space/">PaddleSpots</a></li>
+  <li><a href="https://wcrp.neocities.org/">Tour de Aero USA</a></li>
+</ul>
+
+<h2>Posts</h2>
+<ul>
+{% for post in site.posts limit:5 %}  <li>{{ post.date | date: "%Y-%m-%d" }} <a href="{{ post.url }}">{{ post.title }}</a></li>
+{% endfor %}</ul>
+<p><a href="/posts/">All posts</a></p>
+
+<div class="split">
+  <div>
+    <h2>Things I do...</h2>
+    <ul>
+      <li>Desktop Architect</li>
+      <li>Windows sysadmin</li>
+      <li>Linux sysadmin</li>
+      <li>DevOps</li>
+      <li>I &#9829; Automation platforms</li>
+      <li>Scripting and toolmaking</li>
+      <li>Webdev</li>
+    </ul>
+  </div>
+  <div>
+    <h2>in real life.</h2>
+    <ul>
+      <li>Canoe Racing</li>
+      <li>Photos</li>
+      <li>Skiing!</li>
+      <li>Cycling!</li>
+      <li>Running</li>
+      <li>Hiking</li>
+      <li>Camping</li>
+      <li>Plants</li>
+    </ul>
+  </div>
 </div>

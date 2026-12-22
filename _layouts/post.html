@@ -1,7 +1,4 @@
-{% include post-header.html %}
-<div class="main">
-    <h1>{{ page.title }}</h1>
-    <p>{{ page.date | date: "%B %-d, %Y" }} - {{ page.author }}</p>
-    {{ content }}
-</div>
-{% include footer.html %}
+---
+layout: default
+---
+{{ content }}
